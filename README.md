@@ -1,22 +1,19 @@
 # 🚲 Bike Sales Dashboard (Excel)
 
 ## Overview
-An interactive Excel dashboard built using Pivot Tables, Pivot Charts, Slicers, and formulas to analyze bike sales data.
+An interactive Excel dashboard built using PivotTables, PivotCharts, Slicers, and formulas to analyze customer purchasing behavior.
 
-## Features
+## Tools Used
+- Microsoft Excel
 - Pivot Tables
 - Pivot Charts
-- Interactive Slicers
-- Age Bracket categorization using IF formula
-- Customer Income Analysis
-- Customer Commute Analysis
+- Slicers
+- Formulas
 
 ## Dashboard Preview
-(Add your dashboard screenshot here.)
+![Dashboard](Dashboard.png)
 
-## Skills Demonstrated
-- Microsoft Excel
-- Data Cleaning
-- Dashboard Design
-- Data Visualization
-- Business Analysis
+## Key Insights
+- Middle-aged customers purchased bikes most frequently.
+- Income differs between customers who purchased bikes and those who did not.
+- Commute distance influences bike purchasing behavior.
